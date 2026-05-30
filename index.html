@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arpita Patil | Portfolio</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:#0f172a;
+color:white;
+font-family:Segoe UI,sans-serif;
+}
+
+.navbar{
+background:rgba(15,23,42,0.95);
+backdrop-filter:blur(10px);
+}
+
+.hero{
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+background:linear-gradient(135deg,#0f172a,#1e293b,#312e81);
+}
+
+.hero h1{
+font-size:4rem;
+font-weight:700;
+}
+
+.hero span{
+color:#38bdf8;
+}
+
+.hero p{
+font-size:1.2rem;
+color:#cbd5e1;
+}
+
+.btn-main{
+background:#38bdf8;
+color:white;
+border:none;
+padding:12px 25px;
+}
+
+.btn-main:hover{
+background:#0ea5e9;
+}
+
+.section{
+padding:90px 0;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:50px;
+font-weight:bold;
+color:#38bdf8;
+}
+
+.glass{
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(12px);
+border:1px solid rgba(255,255,255,0.1);
+border-radius:20px;
+padding:25px;
+transition:0.4s;
+height:100%;
+}
+.card-dark h4{
+    color:#60c5f0;
+}
+
+.glass:hover{
+transform:translateY(-8px);
+}
+
+.progress{
+height:20px;
+margin-bottom:20px;
+}
+
+.card-dark{
+background:#1e293b;
+border:none;
+border-radius:20px;
+color:white;
+transition:.4s;
+height:100%;
+}
+
+.card-dark:hover{
+transform:translateY(-8px);
+}
+
+.contact-box{
+background:#1e293b;
+padding:30px;
+border-radius:20px;
+}
+
+footer{
+background:#020617;
+padding:20px;
+text-align:center;
+color:#94a3b8;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:2.5rem;
+}
+
+.hero p{
+font-size:1rem;
+}
+}
+</style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+<div class="container">
+<a class="navbar-brand fw-bold" href="#">Arpita Portfolio</a>
+
+<button class="navbar-toggler"
+type="button"
+data-bs-toggle="collapse"
+data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+<li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+<li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+<li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+</ul>
+</div>
+</div>
+</nav>
+
+<section class="hero">
+<div class="container">
+
+<h1>Hi, I'm <span>Arpita Patil</span></h1>
+
+<p>
+MCA Student| Software Developer
+</p>
+
+<div class="mt-4">
+<a href="#projects" class="btn btn-main me-2">
+View Projects
+</a>
+
+<a href="#contact" class="btn btn-outline-light">
+Contact Me
+</a>
+
+
+
+</div>
+</section>
+
+<section id="about" class="section">
+<div class="container">
+
+<h2 class="section-title">About Me</h2>
+
+<div class="glass text-center">
+<p>
+I am Arpita Patil, an MCA student with a strong interest in
+        web development and software engineering. I enjoy building
+        responsive and user-friendly websites using HTML, CSS,
+        Bootstrap and JavaScript. I am continuously learning new
+        technologies and looking for opportunities to apply my skills
+        in real-world projects.
+</p>
+</div>
+
+</div>
+</section>
+
+<section id="skills" class="section">
+<div class="container">
+
+<h2 class="section-title">Skills</h2>
+
+<div class="glass">
+
+<h6>HTML</h6>
+<div class="progress">
+<div class="progress-bar bg-info" style="width:95%">
+95%
+</div>
+</div>
+
+<h6>CSS</h6>
+<div class="progress">
+<div class="progress-bar bg-success" style="width:90%">
+90%
+</div>
+</div>
+
+<h6>Bootstrap</h6>
+<div class="progress">
+<div class="progress-bar bg-primary" style="width:90%">
+90%
+</div>
+</div>
+
+<h6>JavaScript</h6>
+<div class="progress">
+<div class="progress-bar bg-warning" style="width:80%">
+80%
+</div>
+</div>
+<h6>Java</h6>
+<div class="progress">
+<div class="progress-bar bg-danger" style="width:85%">
+85%
+</div>
+</div>
+
+<h6>Python</h6>
+<div class="progress">
+<div class="progress-bar bg-secondary" style="width:80%">
+80%
+</div>
+</div>
+
+<h6>C Programming</h6>
+<div class="progress">
+<div class="progress-bar bg-success" style="width:85%">
+85%
+</div>
+</div>
+
+<h6>C++</h6>
+<div class="progress">
+<div class="progress-bar bg-info" style="width:80%">
+80%
+</div>
+</div>
+
+<h6>jQuery</h6>
+<div class="progress">
+<div class="progress-bar bg-warning text-dark" style="width:75%">
+75%
+</div>
+</div>
+
+<h6>AngularJS</h6>
+<div class="progress">
+<div class="progress-bar bg-primary" style="width:70%">
+70%
+</div>
+</div>
+
+<h6>SQL</h6>
+<div class="progress">
+<div class="progress-bar bg-light text-dark" style="width:85%">
+85%
+</div>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<section id="projects" class="section">
+<div class="container">
+
+<h2 class="section-title">Projects</h2>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+<div class="card card-dark p-4">
+<h4>DoseBuddy – Medicine Reminder Web App</h4>
+<p>
+Developed a web app for patient registration and scheduling medicine reminders.Implemented dynamic template rendering for interactive UI.
+</p>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card card-dark p-4">
+<h4>Text Emotion Detection using NLP & ML</h4>
+<p>
+Developed a system to classify text emotions: joy, anger, fear, sadness.Processed input text with TF-IDF & CountVectorizer and trained ML models for prediction
+</p>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card card-dark p-4">
+<h4>Data Analyst Project – Sales Dashboard</h4>
+<p>
+reated an interactive dashboard analyzing sales, profit, quantity, and category-wise performance
+</p>
+</div>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<section id="contact" class="section">
+<div class="container">
+
+<h2 class="section-title">Contact Me</h2>
+
+<div class="row justify-content-center">
+<div class="col-md-7">
+
+<div class="contact-box">
+
+<form>
+
+<input
+type="text"
+class="form-control mb-3"
+placeholder="Your Name">
+
+<input
+type="email"
+class="form-control mb-3"
+placeholder="Your Email">
+
+<textarea
+class="form-control mb-3"
+rows="5"
+placeholder="Your Message"></textarea>
+
+<button class="btn btn-main w-100">
+Send Message
+</button>
+
+</form>
+
+</div>
+
+</div>
+</div>
+
+</div>
+</section>
+
+<footer>
+<footer>
+<p>© 2026 Arpita Patil | Software Developer</p>
+
+<p>
+<a href="https://github.com/arpitapatil123"
+target="_blank"
+style="color:#38bdf8;text-decoration:none;">
+GitHub
+</a>
+
+|
+
+<a href="https://www.linkedin.com/in/arpita-patil-69647b312"
+target="_blank"
+style="color:#38bdf8;text-decoration:none;">
+LinkedIn
+</a>
+<p class="mt-3">
+📧 Email:
+<a href="mailto:patilarpita235@gmail.com"
+style="color:#38bdf8;text-decoration:none;">
+patilarpita235@gmail.com
+</a>
+</p>
+</div>
+</footer>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
